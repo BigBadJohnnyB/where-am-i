@@ -1,2 +1,1 @@
-# where-am-i
-One-tap page that sends this device's GPS location to Grok's location log
+This is a one-button page that lets any of John's devices (iPhone Safari, Android Chrome, Windows Chrome/Edge) send its real GPS/Wi-Fi position to Grok: tapping "Send my location to Grok" reads the device's location with the browser Geolocation API (high accuracy) and posts the latitude, longitude, accuracy in meters, and a short device label to a private Google Form, which logs it with a timestamp in a linked Google Sheet that John's bots read. Add `?auto=1` to send on load, or `?d=NAME` to override the device label. It uses no external libraries, makes no other network calls, has no tracking, and is marked noindex; it never uses IP-based location.
